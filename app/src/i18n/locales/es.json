@@ -1,0 +1,119 @@
+{
+  "app": {
+    "tagline": "Tu cadencia, siempre clara",
+    "loading": "Preparando tu calendario…",
+    "offline": "Tus datos se guardan solo en este dispositivo",
+    "persistenceError": "No se pudieron guardar los datos localmente."
+  },
+  "header": {
+    "settings": "Abrir configuración",
+    "toggleLanguage": "Cambiar idioma",
+    "toggleTheme": "Cambiar tema",
+    "controls": "Controles de la aplicación"
+  },
+  "today": {
+    "eyebrow": "Hoy",
+    "holiday": "Festivo",
+    "modified": "Cambio manual",
+    "nextChange": "Próximo cambio",
+    "noNextChange": "No se encontró otro turno en el periodo calculado",
+    "note": "Nota"
+  },
+  "calendar": {
+    "previousMonth": "Mes anterior",
+    "nextMonth": "Mes siguiente",
+    "goToday": "Hoy",
+    "openDay": "Editar {date}",
+    "holiday": "Festivo",
+    "modified": "Turno modificado",
+    "legend": "Leyenda de turnos"
+  },
+  "settings": {
+    "title": "Configuración",
+    "subtitle": "Personaliza la agenda y su cadencia",
+    "general": "General",
+    "calendarTitle": "Título de la agenda",
+    "anchorDate": "Fecha de referencia",
+    "anchorHelp": "Esta fecha corresponde al primer día de la secuencia.",
+    "language": "Idioma",
+    "theme": "Tema",
+    "themeSystem": "Según el sistema",
+    "themeLight": "Claro",
+    "themeDark": "Oscuro",
+    "shifts": "Tipos de turno",
+    "shiftsHelp": "Edita nombre, abreviatura, horario, color y si cuenta como trabajo.",
+    "cycle": "Cadencia",
+    "cycleHelp": "Cada fila representa un día. El ciclo vuelve a empezar al llegar al final.",
+    "data": "Datos y copia de seguridad",
+    "dataHelp": "La información permanece en este dispositivo salvo que exportes una copia.",
+    "close": "Cerrar configuración"
+  },
+  "shiftEditor": {
+    "name": "Nombre",
+    "shortName": "Abreviatura",
+    "start": "Inicio",
+    "end": "Fin",
+    "color": "Color",
+    "countsAsWork": "Día de trabajo",
+    "add": "Añadir tipo de turno",
+    "newName": "Nuevo turno",
+    "newShort": "NT",
+    "delete": "Eliminar {name}",
+    "cannotDelete": "No se puede eliminar mientras aparezca en la cadencia.",
+    "defaultHint": "Valor predeterminado: {value}"
+  },
+  "cycleEditor": {
+    "day": "Día {number}",
+    "selectShift": "Turno del día {number}",
+    "moveBefore": "Mover el día {number} hacia arriba",
+    "moveAfter": "Mover el día {number} hacia abajo",
+    "remove": "Eliminar el día {number}",
+    "addDay": "Añadir día al ciclo",
+    "total": "{count} días",
+    "work": "{count} de trabajo",
+    "rest": "{count} de descanso"
+  },
+  "dataTools": {
+    "localOnly": "Sin cuenta y sin nube en esta versión.",
+    "export": "Exportar copia JSON",
+    "import": "Importar copia JSON",
+    "reset": "Restablecer ejemplo inicial",
+    "confirmReset": "Se borrarán la configuración y todos los cambios manuales de este dispositivo. ¿Continuar?",
+    "exported": "Copia de seguridad exportada.",
+    "imported": "Copia de seguridad importada correctamente.",
+    "resetDone": "Se ha restaurado el ejemplo inicial.",
+    "invalidFile": "No se pudo importar el archivo. Comprueba que sea una copia válida de Motiva Shift."
+  },
+  "dayEditor": {
+    "title": "Editar día",
+    "calculatedShift": "Turno calculado",
+    "replacementShift": "Sustitución para este día",
+    "useCalculated": "Usar el turno calculado",
+    "holiday": "Marcar como festivo",
+    "note": "Nota",
+    "notePlaceholder": "Servicio extraordinario, cambio, formación…",
+    "save": "Guardar día",
+    "restore": "Restaurar día",
+    "cancel": "Cancelar",
+    "saved": "Día actualizado.",
+    "restored": "Se ha restaurado el turno calculado."
+  },
+  "shifts": {
+    "afternoon": "Tarde",
+    "morning": "Mañana",
+    "night": "Noche",
+    "rest": "Libre",
+    "custom": "Turno"
+  },
+  "shiftShort": {
+    "afternoon": "T",
+    "morning": "M",
+    "night": "N",
+    "rest": "L",
+    "custom": "TU"
+  },
+  "common": {
+    "close": "Cerrar",
+    "cancel": "Cancelar"
+  }
+}

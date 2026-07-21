@@ -1,0 +1,119 @@
+{
+  "app": {
+    "tagline": "Your pattern, always clear",
+    "loading": "Preparing your calendar…",
+    "offline": "Your data is stored only on this device",
+    "persistenceError": "Local data could not be saved."
+  },
+  "header": {
+    "settings": "Open settings",
+    "toggleLanguage": "Change language",
+    "toggleTheme": "Change theme",
+    "controls": "Application controls"
+  },
+  "today": {
+    "eyebrow": "Today",
+    "holiday": "Holiday",
+    "modified": "Manual change",
+    "nextChange": "Next change",
+    "noNextChange": "No other shift was found in the calculated period",
+    "note": "Note"
+  },
+  "calendar": {
+    "previousMonth": "Previous month",
+    "nextMonth": "Next month",
+    "goToday": "Today",
+    "openDay": "Edit {date}",
+    "holiday": "Holiday",
+    "modified": "Modified shift",
+    "legend": "Shift legend"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Personalise the calendar and its pattern",
+    "general": "General",
+    "calendarTitle": "Calendar title",
+    "anchorDate": "Reference date",
+    "anchorHelp": "This date corresponds to the first day of the sequence.",
+    "language": "Language",
+    "theme": "Theme",
+    "themeSystem": "Follow system",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "shifts": "Shift types",
+    "shiftsHelp": "Edit the name, short label, times, colour and whether it counts as work.",
+    "cycle": "Pattern",
+    "cycleHelp": "Each row represents one day. The pattern starts again after the final row.",
+    "data": "Data and backup",
+    "dataHelp": "Information remains on this device unless you export a backup.",
+    "close": "Close settings"
+  },
+  "shiftEditor": {
+    "name": "Name",
+    "shortName": "Short label",
+    "start": "Start",
+    "end": "End",
+    "color": "Colour",
+    "countsAsWork": "Work day",
+    "add": "Add shift type",
+    "newName": "New shift",
+    "newShort": "NS",
+    "delete": "Delete {name}",
+    "cannotDelete": "This shift cannot be deleted while it is used in the pattern.",
+    "defaultHint": "Default value: {value}"
+  },
+  "cycleEditor": {
+    "day": "Day {number}",
+    "selectShift": "Shift for day {number}",
+    "moveBefore": "Move day {number} up",
+    "moveAfter": "Move day {number} down",
+    "remove": "Remove day {number}",
+    "addDay": "Add day to pattern",
+    "total": "{count} days",
+    "work": "{count} work",
+    "rest": "{count} rest"
+  },
+  "dataTools": {
+    "localOnly": "No account and no cloud in this version.",
+    "export": "Export JSON backup",
+    "import": "Import JSON backup",
+    "reset": "Restore initial example",
+    "confirmReset": "The configuration and all manual changes on this device will be deleted. Continue?",
+    "exported": "Backup exported.",
+    "imported": "Backup imported successfully.",
+    "resetDone": "The initial example has been restored.",
+    "invalidFile": "The file could not be imported. Check that it is a valid Motiva Shift backup."
+  },
+  "dayEditor": {
+    "title": "Edit day",
+    "calculatedShift": "Calculated shift",
+    "replacementShift": "Replacement for this day",
+    "useCalculated": "Use calculated shift",
+    "holiday": "Mark as a holiday",
+    "note": "Note",
+    "notePlaceholder": "Extra duty, swap, training…",
+    "save": "Save day",
+    "restore": "Restore day",
+    "cancel": "Cancel",
+    "saved": "Day updated.",
+    "restored": "The calculated shift has been restored."
+  },
+  "shifts": {
+    "afternoon": "Afternoon",
+    "morning": "Morning",
+    "night": "Night",
+    "rest": "Rest",
+    "custom": "Shift"
+  },
+  "shiftShort": {
+    "afternoon": "A",
+    "morning": "M",
+    "night": "N",
+    "rest": "R",
+    "custom": "SH"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel"
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Motiva Shift</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6658d3" />
+      <stop offset="1" stop-color="#2b9aa0" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#g)" />
+  <rect x="100" y="118" width="312" height="286" rx="54" fill="#fff" opacity=".96" />
+  <rect x="100" y="118" width="312" height="82" rx="54" fill="#fff" />
+  <rect x="146" y="82" width="34" height="86" rx="17" fill="#fff" />
+  <rect x="332" y="82" width="34" height="86" rx="17" fill="#fff" />
+  <path d="M162 253h72v72h-72zM278 253h72v72h-72z" fill="#6658d3" rx="16" />
+  <circle cx="198" cy="289" r="16" fill="#fff" />
+  <path d="M308 270v38l28 16" fill="none" stroke="#fff" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

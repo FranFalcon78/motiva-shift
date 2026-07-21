@@ -1,0 +1,35 @@
+{
+  "name": "motiva-shift",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Calendario de turnos rotatorios configurable y local-first.",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc -b --pretty false",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "npm run typecheck && npm run test && npm run build"
+  },
+  "dependencies": {
+    "dexie": "4.4.4",
+    "pinia": "4.0.2",
+    "vue": "3.5.40",
+    "vue-i18n": "11.4.7"
+  },
+  "devDependencies": {
+    "@tsconfig/node22": "22.0.5",
+    "@types/node": "26.1.1",
+    "@vitejs/plugin-vue": "6.0.8",
+    "@vue/tsconfig": "0.9.1",
+    "typescript": "5.9.3",
+    "vite": "8.1.5",
+    "vitest": "4.1.10",
+    "vue-tsc": "3.3.7"
+  }
+}
