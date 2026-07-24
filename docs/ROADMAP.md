@@ -1,62 +1,71 @@
-# Roadmap
+# Hoja de ruta
 
-## 0.1 — Núcleo web funcional
+## Hito 0 — Base del proyecto — completado
 
-- Calendario mensual.
+- Vue, TypeScript, Vite y pruebas.
+- Documentación para herramientas de IA.
+- Diseño móvil-first.
+
+## Hito 1 — Producto web 0.1 — completado
+
 - Motor universal de ciclos.
-- Configuración y excepciones.
+- Calendario mensual.
+- Configuración de turnos y cadencia.
+- Excepciones, notas y festivos.
+- Varios calendarios guardados.
 - Español e inglés.
-- Persistencia, exportación e importación.
+- Persistencia y copias JSON.
 
-## 0.2 — Edición avanzada
+## Hito 2 — Pulido 0.2
 
-- Crear y eliminar tipos de turno.
-- Reordenación táctil de la secuencia.
-- Validaciones y mensajes de ayuda mejorados.
+Prioridad inmediata:
+
+- Validación visual y mensajes de error en formularios.
+- Arrastrar y soltar días del ciclo sin perjudicar accesibilidad.
+- Selector de plantilla inicial: americano, 4×4, 2×2 y vacío.
 - Vista anual.
-- Estadísticas básicas de trabajo y descanso.
+- Búsqueda y listado de excepciones.
+- Deshacer cambios recientes.
+- Pruebas de componentes y pruebas end-to-end.
 
-## 0.3 — Varias agendas
+## Hito 3 — Varios calendarios 0.3
 
-- Perfiles independientes.
-- Superposición opcional de agendas.
-- Copiar una configuración.
-- Comparación familiar o de equipos.
+- Superponer dos o más calendarios.
+- Elegir visibilidad y color de cada capa.
+- Comparar turnos de pareja, familia o equipo.
+- Compartir una imagen mensual sin datos sensibles adicionales.
 
-## 0.4 — Personalización
+## Hito 4 — Personalización 0.4
 
-- Temas visuales seleccionables.
-- Imagen de cabecera y logotipo local.
-- Plantillas profesionales neutrales.
-- Tamaño de texto y densidad.
+- Diseños seleccionables.
+- Imagen o logotipo local por calendario.
+- Fondo y cabecera configurables.
+- Más idiomas y comprobación RTL completa.
+- Formatos regionales de fecha y hora.
 
-## 0.5 — Interoperabilidad
+## Hito 5 — Utilidades 0.5
 
-- Exportar imagen del mes.
-- Exportar/importar iCalendar.
-- Integración opcional con calendarios del dispositivo.
-- Copias de seguridad mejoradas.
-
-## 0.6 — Android con Capacitor
-
-- Añadir Capacitor y plataforma Android.
-- Iconos y pantalla de arranque.
-- Compartir y sistema de archivos nativos.
+- Estadísticas de horas, noches, descansos y festivos.
+- Exportación a ICS.
+- Importación selectiva.
 - Notificaciones locales.
-- Pruebas en dispositivos físicos.
+- Widget de turno actual y siguiente.
 
-## 0.7 — Publicación y monetización
+## Hito 6 — Android 0.6
 
-- Política de privacidad y ficha de Play Store.
-- Prueba interna y cerrada.
-- Consentimiento publicitario.
-- Banner adaptativo no intrusivo.
-- Compra opcional para retirar publicidad.
-- Espacio de patrocinio claramente identificado.
+- Capacitor y proyecto Android.
+- Icono adaptativo y pantalla de inicio.
+- Permisos mínimos.
+- Pruebas en varios tamaños y versiones Android.
+- Copias de seguridad y restauración verificadas.
+- Paquete AAB firmado para pruebas internas.
 
-## 1.0 — Lanzamiento estable
+## Hito 7 — Publicación y monetización 1.0
 
-- Accesibilidad revisada.
-- Analítica respetuosa y opcional, si se incorpora.
-- Traducciones adicionales.
-- Soporte y procedimiento de incidencias.
+- Ficha de Play Store en español e inglés.
+- Política de privacidad y formulario de seguridad de datos.
+- Consentimiento publicitario europeo.
+- Banner adaptativo discreto.
+- Compra para retirar anuncios, si se decide.
+- Medición de estabilidad sin recopilar calendarios o notas.
+- Patrocinios y afiliación solo en espacios claramente identificados.

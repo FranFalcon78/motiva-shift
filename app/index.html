@@ -2,17 +2,18 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#f5f7fb" />
-    <meta
-      name="description"
-      content="Motiva Shift: calendario configurable para turnos rotatorios."
-    />
-    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
-    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="theme-color" content="#F5F7FB" />
+    <meta name="description" content="Motiva Shift: calendario configurable para turnos rotatorios y ciclos de trabajo." />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Motiva Shift" />
     <title>Motiva Shift</title>
   </head>
   <body>
+    <noscript>Motiva Shift necesita JavaScript para calcular y mostrar los turnos.</noscript>
     <div id="app"></div>
     <script type="module" src="/src/main.ts"></script>
   </body>

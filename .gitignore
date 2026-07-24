@@ -1,30 +1,32 @@
-# Dependencies
+# Dependencies and build output
 node_modules/
 app/node_modules/
-
-# Build output
-dist/
 app/dist/
+coverage/
 
-# Environment files
+# Environment and local settings
 .env
 .env.*
 !.env.example
+*.local
 
-# Editors and operating systems
-.vscode/
+# IDE and operating system
+.vscode/*
+!.vscode/extensions.json
 .idea/
 .DS_Store
 Thumbs.db
 
-# Logs
+# Logs and temporary files
 *.log
 npm-debug.log*
-yarn-debug.log*
-pnpm-debug.log*
+.tmp/
+tmp/
 
-# Android and Capacitor (future phases)
+# Android (future Capacitor phase)
 app/android/.gradle/
+app/android/local.properties
 app/android/app/build/
 app/android/build/
-app/.capacitor/
+*.jks
+*.keystore

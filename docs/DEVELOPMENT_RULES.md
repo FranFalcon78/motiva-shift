@@ -1,40 +1,65 @@
 # Reglas de desarrollo
 
-## Objetivo
+## Trabajo por tareas pequeñas
 
-Mantener Motiva Shift legible, comprobable y fácil de continuar con ChatGPT, MiMo Code o Codex.
+Cada solicitud debe describir un resultado verificable. Evitar prompts como “mejora toda la aplicación”. Preferir:
 
-## Reglas obligatorias
+```text
+Añade una vista anual que reutilice shiftEngine, mantenga el selector de calendario y tenga pruebas para años bisiestos.
+```
 
-1. Leer la especificación y arquitectura antes de cambiar código.
-2. No codificar patrones profesionales como reglas fijas.
-3. Mantener la lógica de fechas en `src/domain`.
-4. Usar fechas civiles ISO `YYYY-MM-DD`; no persistir objetos `Date`.
-5. Añadir pruebas cuando cambie el motor de turnos.
-6. No introducir texto visible sin una clave de traducción.
-7. No añadir dependencias sin justificarlo en el commit o changelog.
-8. No almacenar datos personales en servicios remotos durante esta fase.
-9. Evitar componentes de más de aproximadamente 300 líneas; dividir por responsabilidad.
-10. Ejecutar `npm run check` antes de considerar terminado un cambio.
+## Ciclo recomendado
+
+1. Crear rama Git.
+2. Leer especificación y arquitectura.
+3. Implementar el cambio más pequeño completo.
+4. Añadir o actualizar pruebas.
+5. Ejecutar `npm run check`.
+6. Revisar móvil, escritorio, claro y oscuro.
+7. Actualizar `CHANGELOG.md`.
+8. Hacer commit.
 
 ## Convenciones
 
-- Nombres de archivos de componentes en PascalCase.
-- Utilidades y servicios en camelCase.
-- Tipos explícitos en fronteras de módulos.
-- Acciones destructivas con confirmación.
-- Botones táctiles de al menos 44 × 44 px cuando sea posible.
-- CSS con propiedades lógicas para facilitar RTL en el futuro.
+- Código y nombres internos en inglés.
+- Interfaz siempre mediante i18n.
+- Fechas de dominio como `YYYY-MM-DD`.
+- Marcas temporales como ISO 8601.
+- Identificadores opacos generados con `createId`.
+- Colores como hexadecimal de seis dígitos en la interfaz actual.
 
-## Git
+## Dependencias
 
-Ejemplos de commits:
+Antes de añadir una dependencia:
 
-```text
-feat: add editable cycle sequence
-fix: calculate dates before anchor correctly
-test: cover negative cycle offsets
-docs: update Android roadmap
-```
+- Confirmar que resuelve un problema real.
+- Revisar licencia y mantenimiento.
+- Evaluar tamaño del paquete.
+- Evitar SDK que recopilen datos en segundo plano.
+- Documentar el motivo en `DECISIONS.md` si afecta arquitectura.
 
-Cada commit debe representar un cambio coherente y ejecutable.
+## Privacidad
+
+No introducir:
+
+- Cuentas.
+- Analítica.
+- Publicidad.
+- Crash reporting externo.
+- Carga de imágenes a servidores.
+- Sincronización en nube.
+
+sin actualizar producto, privacidad, consentimiento y ficha de Play Store.
+
+## Revisión manual mínima
+
+- Navegar seis meses hacia delante y atrás.
+- Editar fecha de referencia y comprobar el cambio inmediato.
+- Añadir y retirar un día del ciclo.
+- Cambiar un día, marcar festivo y restaurarlo.
+- Crear y eliminar un segundo calendario.
+- Recargar y verificar persistencia.
+- Exportar, restablecer e importar.
+- Cambiar español/inglés.
+- Cambiar tema claro/oscuro.
+- Probar ancho de 320, 390, 768 y 1280 px.

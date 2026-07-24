@@ -1,14 +1,22 @@
 # Prompt de revisión para Codex
 
-Revisa el repositorio Motiva Shift como una aplicación Vue 3 + TypeScript destinada a convertirse posteriormente en Android mediante Capacitor.
+Revisa el repositorio Motiva Shift como responsable técnico. Lee primero `AGENTS.md` y todos los documentos de `docs/`.
 
-Lee primero la documentación de `docs/`. Después:
+Objetivo de esta revisión:
 
-1. Ejecuta `cd app && npm install && npm run check`.
-2. Busca errores de cálculo de fechas, especialmente antes de la fecha de referencia, años bisiestos y zonas horarias.
-3. Comprueba que una excepción no modifica la cadencia global.
-4. Revisa validación de importaciones JSON y persistencia IndexedDB.
-5. Comprueba accesibilidad básica, internacionalización y diseño a 360 px.
-6. No implementes funciones fuera de la versión 0.1.
-7. Aplica correcciones pequeñas con pruebas.
-8. Entrega un resumen priorizado: bloqueantes, importantes y mejoras opcionales.
+- Detectar errores de cálculo de fechas, especialmente antes de la fecha de referencia, cambios de mes, años bisiestos y horario de verano.
+- Revisar que las excepciones no muten la cadencia.
+- Comprobar consistencia del modelo y riesgos de pérdida de datos.
+- Revisar accesibilidad y usabilidad móvil.
+- Detectar textos visibles fuera de i18n.
+- Revisar errores TypeScript, Vue y Dexie.
+- Identificar dependencias innecesarias o riesgos de seguridad.
+
+Ejecuta desde `app/`:
+
+```bash
+npm ci
+npm run check
+```
+
+Presenta primero los hallazgos ordenados por severidad y con archivo/línea. No hagas una refactorización amplia sin justificarla. Corrige únicamente problemas confirmados, añade pruebas de regresión y vuelve a ejecutar `npm run check`.
