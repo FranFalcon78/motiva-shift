@@ -105,7 +105,6 @@
     "weekStart": "Primer día de la semana",
     "monday": "Lunes",
     "sunday": "Domingo",
-    "showTimes": "Mostrar horarios en el calendario",
     "density": "Densidad del calendario",
     "comfortable": "Cómoda",
     "compact": "Compacta",
@@ -162,9 +161,13 @@
       "Publicidad y versión sin anuncios"
     ],
     "privacyTitle": "Privacidad desde el inicio",
-    "privacy": "La versión 0.2 guarda la información en IndexedDB dentro del dispositivo. No necesita registro ni conexión para calcular los turnos.",
-    "disclaimerTitle": "Aviso",
-    "disclaimer": "Motiva Shift es una herramienta personal de planificación. No representa oficialmente a ninguna empresa, administración, cuerpo de seguridad o servicio de emergencias."
+    "privacy": "Motiva Shift guarda la información en IndexedDB dentro del dispositivo. No necesita registro ni conexión para calcular los turnos."
+  },
+  "advertising": {
+    "placeholder": "Espacio publicitario",
+    "privacyOptions": "Privacidad de la publicidad",
+    "loading": "Cargando anuncio…",
+    "unavailable": "Anuncio no disponible"
   },
   "common": {
     "close": "Cerrar",

@@ -1,0 +1,11 @@
+<!--
+  Motiva Shift — Master icon (1024×1024)
+  Blue square (#4F46E5) with rounded corners and white clock.
+  Use this as the source for Android launcher icons, adaptive icons, and splash screens.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" rx="256" fill="#4F46E5"/>
+  <circle cx="512" cy="512" r="312" fill="none" stroke="#fff" stroke-width="96"/>
+  <path d="M512 264v264l172 100" fill="none" stroke="#fff" stroke-width="96" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="512" cy="512" r="44" fill="#fff"/>
+</svg>

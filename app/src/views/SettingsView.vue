@@ -257,24 +257,29 @@ async function resetApp(): Promise<void> {
 
       <div v-if="activeSchedule.cycle.length" class="cycle-editor">
         <div v-for="(entry, index) in activeSchedule.cycle" :key="entry.id" class="cycle-row">
-          <span class="cycle-row__number">{{ index + 1 }}</span>
-          <label class="field field--inline">
-            <span class="sr-only">{{ t('settings.cycleDay', { day: index + 1 }) }}</span>
-            <select v-model="entry.shiftTypeId">
-              <option v-for="shift in activeSchedule.shifts" :key="shift.id" :value="shift.id">
-                {{ localizedText(shift.abbreviations, locale) }} — {{ localizedText(shift.names, locale) }}
-              </option>
-            </select>
-          </label>
+          <div class="cycle-row__top">
+            <span class="cycle-row__number">{{ index + 1 }}</span>
+            <label class="field cycle-row__select">
+              <span class="sr-only">{{ t('settings.cycleDay', { day: index + 1 }) }}</span>
+              <select v-model="entry.shiftTypeId">
+                <option v-for="shift in activeSchedule.shifts" :key="shift.id" :value="shift.id">
+                  {{ localizedText(shift.abbreviations, locale) }} — {{ localizedText(shift.names, locale) }}
+                </option>
+              </select>
+            </label>
+          </div>
           <div class="cycle-row__actions">
-            <button type="button" class="icon-button icon-button--small" :disabled="index === 0" :aria-label="t('settings.moveUp')" @click="store.moveCycleDay(index, -1)">
+            <button type="button" class="cycle-row__btn" :disabled="index === 0" :aria-label="t('settings.moveUp')" @click="store.moveCycleDay(index, -1)">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 15 7-7 7 7" /></svg>
+              <span>{{ t('settings.moveUp') }}</span>
             </button>
-            <button type="button" class="icon-button icon-button--small" :disabled="index === activeSchedule.cycle.length - 1" :aria-label="t('settings.moveDown')" @click="store.moveCycleDay(index, 1)">
+            <button type="button" class="cycle-row__btn" :disabled="index === activeSchedule.cycle.length - 1" :aria-label="t('settings.moveDown')" @click="store.moveCycleDay(index, 1)">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7" /></svg>
+              <span>{{ t('settings.moveDown') }}</span>
             </button>
-            <button type="button" class="icon-button icon-button--small icon-button--danger" :aria-label="t('settings.removeCycleDay')" @click="store.removeCycleDay(index)">
+            <button type="button" class="cycle-row__btn cycle-row__btn--danger" :aria-label="t('settings.removeCycleDay')" @click="store.removeCycleDay(index)">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg>
+              <span>{{ t('settings.removeCycleDay') }}</span>
             </button>
           </div>
         </div>
@@ -338,11 +343,6 @@ async function resetApp(): Promise<void> {
             <option value="comfortable">{{ t('settings.comfortable') }}</option>
             <option value="compact">{{ t('settings.compact') }}</option>
           </select>
-        </label>
-        <label class="toggle-field toggle-field--boxed">
-          <input v-model="appData.preferences.showTimes" type="checkbox" />
-          <span class="toggle" aria-hidden="true"></span>
-          <span>{{ t('settings.showTimes') }}</span>
         </label>
         <label class="toggle-field toggle-field--boxed">
           <input v-model="appData.preferences.useIndividualColors" type="checkbox" />

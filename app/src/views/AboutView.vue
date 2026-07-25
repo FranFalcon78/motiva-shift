@@ -14,8 +14,8 @@ function list(key: string): string[] {
     <section class="about-hero">
       <div class="about-hero__mark" aria-hidden="true">
         <svg viewBox="0 0 48 48">
-          <path d="M24 5.5a18.5 18.5 0 1 0 18.5 18.5A18.52 18.52 0 0 0 24 5.5Zm0 31A12.5 12.5 0 1 1 36.5 24 12.52 12.52 0 0 1 24 36.5Z" />
-          <path d="M24 11v13l8.5 5" />
+          <rect x="4" y="4" width="40" height="40" rx="10" fill="currentColor" />
+          <path d="M24 12v12l8 5" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
         </svg>
       </div>
       <p class="section-eyebrow">{{ t('about.version', { version }) }}</p>
@@ -40,11 +40,6 @@ function list(key: string): string[] {
     <section class="settings-card prose-card">
       <h2>{{ t('about.privacyTitle') }}</h2>
       <p>{{ t('about.privacy') }}</p>
-    </section>
-
-    <section class="settings-card prose-card prose-card--notice">
-      <h2>{{ t('about.disclaimerTitle') }}</h2>
-      <p>{{ t('about.disclaimer') }}</p>
     </section>
   </div>
 </template>

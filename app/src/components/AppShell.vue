@@ -1,12 +1,20 @@
 <script setup lang="ts">
+import { onMounted } from 'vue'
 import { storeToRefs } from 'pinia'
 import { useI18n } from 'vue-i18n'
 import { RouterLink, RouterView } from 'vue-router'
 import { useAppStore } from '../stores/app'
+import { useAdvertisingStore } from '../stores/advertising'
+import AdBannerSlot from './advertising/AdBannerSlot.vue'
 
 const store = useAppStore()
 const { activeSchedule } = storeToRefs(store)
 const { t } = useI18n()
+const adStore = useAdvertisingStore()
+
+onMounted(() => {
+  adStore.initialize()
+})
 </script>
 
 <template>
@@ -31,6 +39,8 @@ const { t } = useI18n()
     <main class="app-main">
       <RouterView />
     </main>
+
+    <AdBannerSlot />
 
     <nav class="bottom-nav" :aria-label="t('app.name')">
       <RouterLink to="/" class="bottom-nav__item">

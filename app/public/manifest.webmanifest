@@ -3,7 +3,7 @@
   "short_name": "Motiva Shift",
   "description": "Calendario configurable para turnos rotatorios y ciclos de trabajo.",
   "lang": "es",
-  "start_url": "./#/calendar",
+  "start_url": "./#/",
   "display": "standalone",
   "background_color": "#F5F7FB",
   "theme_color": "#4F46E5",

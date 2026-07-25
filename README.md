@@ -13,6 +13,7 @@ Calendario de turnos rotatorios para dispositivos móviles. Funciona sin conexi�
 - Tema claro, oscuro y automático
 - Colores uniformes por defecto, individuales opcionales
 - Diseño mobile-first optimizado para Android
+- Arquitectura publicitaria preparada para AdMob (desactivada)
 
 ## Desarrollo
 
@@ -30,4 +31,4 @@ npm run check
 
 ## Versión
 
-0.2.1
+0.3.0

@@ -105,7 +105,6 @@
     "weekStart": "First day of the week",
     "monday": "Monday",
     "sunday": "Sunday",
-    "showTimes": "Show times in the calendar",
     "density": "Calendar density",
     "comfortable": "Comfortable",
     "compact": "Compact",
@@ -162,9 +161,13 @@
       "Advertising and an ad-free option"
     ],
     "privacyTitle": "Privacy from the start",
-    "privacy": "Version 0.2 stores information in IndexedDB on the device. It needs no account or connection to calculate shifts.",
-    "disclaimerTitle": "Notice",
-    "disclaimer": "Motiva Shift is a personal planning tool. It does not officially represent any company, public administration, security service or emergency service."
+    "privacy": "Motiva Shift stores information in IndexedDB on the device. It needs no account or connection to calculate shifts."
+  },
+  "advertising": {
+    "placeholder": "Advertising space",
+    "privacyOptions": "Ad privacy options",
+    "loading": "Loading ad…",
+    "unavailable": "Ad unavailable"
   },
   "common": {
     "close": "Close",
