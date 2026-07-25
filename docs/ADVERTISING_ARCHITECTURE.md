@@ -4,6 +4,8 @@
 
 La capa publicitaria está desacoplada del resto de la aplicación. Ningún componente de calendario, inicio, configuración o información importa AdMob directamente.
 
+**Estado actual (v0.4.0):** La publicidad está completamente desactivada. No hay SDK publicitario, no se muestran anuncios, no se reservan espacios.
+
 ## Estructura
 
 ```
@@ -31,6 +33,8 @@ Las variables de entorno Vite controlan el comportamiento:
 | `VITE_AD_PROVIDER` | `admob` | Proveedor futuro |
 | `VITE_AD_TEST_MODE` | `true` | Usa IDs de prueba |
 
+**Protección de compilación:** Si `VITE_ADVERTISING_ENABLED=true` en una build de producción, se muestra un error en consola.
+
 ## Estados del servicio
 
 - `disabled` — publicidad apagada
@@ -41,16 +45,31 @@ Las variables de entorno Vite controlan el comportamiento:
 - `failed` — error al cargar
 - `removed` — eliminado manualmente
 
-## Flujo futuro (Android + AdMob)
+## Fase futura: integración con AdMob
 
-1. Iniciar consentimiento (UMP SDK)
-2. Mostrar formulario si corresponde
-3. Comprobar `canRequestAds`
-4. Inicializar AdMob
-5. Cargar banner adaptativo
-6. Mostrar banner
+### Paso 1: Elegir integración
+- Opción A: Plugin Capacitor mantenido (ej: `@capacitor-community/admob`)
+- Opción B: Plugin nativo propio
 
-**Nunca** solicitar anuncios antes de obtener consentimiento válido.
+### Paso 2: Integrar Google UMP
+1. Instalar UMP SDK
+2. Ejecutar `requestConsentInfoUpdate`
+3. Mostrar formulario cuando `isPrivacyOptionsRequired()`
+4. Comprobar `canRequestAds` antes de inicializar AdMob
+5. Actualizar política de privacidad y Seguridad de datos
+
+### Paso 3: Integrar AdMob
+1. Inicializar Mobile Ads solo después de `canRequestAds = true`
+2. Cargar banner adaptativo anclado
+3. Ubicar encima de la navegación inferior
+4. Usar siempre unidades de prueba durante desarrollo
+5. Almacenar configuración de producción fuera del código
+
+### Paso 4: Preparar para lanzamiento
+1. Actualizar política de privacidad
+2. Completar Seguridad de datos en Play Console
+3. Marcar "Contiene anuncios" en Play Console
+4. Actualizar `adsRemoved` si existe versión premium
 
 ## Versión sin publicidad
 
@@ -65,3 +84,4 @@ El estado `adsRemoved: boolean` permite desactivar toda la publicidad. Cuando es
 - No incluir claves, secretos ni `.jks`/`.keystore` en Git
 - Usar siempre IDs de prueba durante el desarrollo
 - Revisar Seguridad de datos de Google Play antes de publicar
+- No integrar Criteo ni mediación en la primera versión con publicidad

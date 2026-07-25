@@ -2,6 +2,26 @@
 
 Todos los cambios relevantes de Motiva Shift se documentarán aquí.
 
+## [0.4.0] - 2026-07-25
+
+### Preparación para Google Play
+
+- **Firma de release:** `app/build.gradle` carga `keystore.properties` condicionalmente. Eliminadas contraseñas hardcodeadas. Añadido `keystore.properties.example` como plantilla.
+- **AndroidManifest:** `allowBackup="false"`, `usesCleartextTraffic="false"`, añadido `data_extraction_rules.xml` para API 31+.
+- **Versionado:** `versionCode=1` (primera subida), `versionName="0.4.0"`. Documentado que `versionCode` debe incrementarse en cada subida.
+- **SDK:** compileSdk=36, targetSdk=36, minSdk=24 (Capacitor 8 compatible).
+- **Scripts Android:** añadidos `android:sync`, `android:open`, `android:debug`, `android:bundle` en `package.json`.
+- **GitHub Actions:** workflow CI con typecheck, tests, build y build debug Android en PRs.
+- **Política de privacidad:** reubicada en `docs/privacy-policy/` para GitHub Pages (español + inglés).
+- **Página de inicio:** `docs/index.html` como landing page para GitHub Pages.
+- **Store listing:** carpetas `store-listing/es-ES/` y `store-listing/en-US/` con nombre, descripción, notas de versión.
+- **Checklist gráficos:** `store-listing/GRAPHICS_CHECKLIST.md` con requisitos de iconos y capturas.
+- **Play Console checklist:** `docs/PLAY_CONSOLE_CHECKLIST.md` con todos los pasos manuales.
+- **Release Android:** `docs/RELEASE_ANDROID.md` con instrucciones de compilación y publicación.
+- **Test plan:** `docs/MANUAL_TEST_PLAN.md` con 15 categorías de pruebas.
+- **Protección publicitaria:** `adConfig.ts` advierte si publicidad activada en build de producción.
+- **Publicidad desactivada:** `VITE_ADVERTISING_ENABLED=false` por defecto en todas las builds.
+
 ## [0.3.0] - 2026-07-25
 
 ### Añadido

@@ -1,0 +1,43 @@
+# App Name
+Motiva Shift
+
+# Short name (max 30 chars)
+Motiva Shift
+
+# Full description (max 4000 chars)
+Motiva Shift is a configurable calendar for people with rotating shifts, on-call duties and repeating work cycles.
+
+It automatically calculates which shift you have each day based on a sequence you define. It works completely offline, without user accounts and without sending data to any server.
+
+KEY FEATURES:
+
+• Fully configurable pattern: define any shift sequence (morning, afternoon, night, rest) and repeat it indefinitely into the past and future.
+
+• Reference date: choose a day when you know exactly which shift applied and the app calculates everything else.
+
+• Day exceptions: change a specific shift, mark holidays or add notes without altering the base pattern.
+
+• Multiple calendars: save and manage different schedules (personal, family, work).
+
+• Editable schedules: set start and end times for each shift type.
+
+• Customisable colours: assign a colour to each shift or use uniform colours.
+
+• Export and import: create JSON backups and transfer them to another device.
+
+• Languages: available in Spanish and English with automatic device language detection.
+
+• Light and dark theme: automatically adapts to the system or allows manual choice.
+
+• Mobile-first design: optimised for phone screens in portrait orientation.
+
+MAINTENANCE:
+
+• Your data is stored only on your device (IndexedDB).
+• No account, internet connection or registration needed.
+• No information is sent to external servers.
+• You can export a JSON copy and uninstall the app without losing data as long as you keep the copy.
+
+Motiva Shift is designed for any sector with rotating shifts: security, healthcare, emergency services, transport, industry, hospitality and 24-hour services.
+
+Developed by Motiva Studio (motiva.studio).

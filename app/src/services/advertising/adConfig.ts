@@ -11,8 +11,18 @@ function envString(key: string, fallback: string): string {
 }
 
 export function loadAdConfig(): AdvertisingConfig {
+  const enabled = envBool('VITE_ADVERTISING_ENABLED', false)
+
+  if (enabled && import.meta.env.PROD) {
+    console.error(
+      '[Motiva Shift] ADVERTISING IS ENABLED IN PRODUCTION BUILD. ' +
+      'This requires a native AdMob provider and Google UMP consent. ' +
+      'Set VITE_ADVERTISING_ENABLED=false for production builds.',
+    )
+  }
+
   return {
-    advertisingEnabled: envBool('VITE_ADVERTISING_ENABLED', false),
+    advertisingEnabled: enabled,
     demoMode: envBool('VITE_AD_DEMO_MODE', false),
     provider: envString('VITE_AD_PROVIDER', 'admob') as AdvertisingConfig['provider'],
     placement: 'bottom',

@@ -1,0 +1,12 @@
+# Notas de la versión 0.4.0
+
+• Calendario de turnos rotatorios con cadencia totalmente configurable
+• Pantalla de inicio con turno actual, próximo cambio y días relevantes
+• Calendario mensual simplificado con indicadores de festivo y notas
+• Editor de días con sustitución de turno, festivos y anotaciones
+• Varios calendarios guardados con duplicación y eliminación
+• Colores uniformes por defecto con opción de colores individuales
+• Tema claro y oscuro con detección automática
+• Español e inglés con idioma del dispositivo
+• Copia de seguridad local mediante exportación JSON
+• Diseño optimizado para móviles en orientación vertical

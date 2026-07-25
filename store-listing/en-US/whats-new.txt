@@ -1,0 +1,12 @@
+# Version 0.4.0 release notes
+
+• Rotating shift calendar with fully configurable pattern
+• Home screen with current shift, next change and upcoming days
+• Simplified monthly calendar with holiday and note indicators
+• Day editor with shift substitution, holidays and notes
+• Multiple saved calendars with duplication and deletion
+• Uniform colours by default with individual colour option
+• Light and dark theme with automatic detection
+• Spanish and English with device language
+• Local backup via JSON export
+• Mobile-optimised design for portrait orientation

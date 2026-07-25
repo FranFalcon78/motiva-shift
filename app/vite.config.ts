@@ -5,7 +5,7 @@ export default defineConfig({
   base: './',
   plugins: [vue()],
   define: {
-    __APP_VERSION__: JSON.stringify('0.3.0'),
+    __APP_VERSION__: JSON.stringify('0.4.0'),
   },
   test: {
     environment: 'node',

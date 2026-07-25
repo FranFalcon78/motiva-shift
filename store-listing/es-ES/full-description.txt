@@ -1,0 +1,43 @@
+# Nombre de la aplicación
+Motiva Shift
+
+# Nombre corto (máx. 30 caracteres)
+Motiva Shift
+
+# Descripción completa (máx. 4000 caracteres)
+Motiva Shift es un calendario configurable para personas con turnos rotatorios, guardias y ciclos de trabajo repetitivos.
+
+Calcula automáticamente qué turno te toca cada día a partir de una secuencia que tú defines. Funciona completamente sin conexión, sin cuentas de usuario y sin enviar datos a ningún servidor.
+
+CARACTERÍSTICAS PRINCIPALES:
+
+• Cadencia totalmente configurable: define cualquier secuencia de turnos (mañana, tarde, noche, libre) y repítela indefinidamente hacia el pasado y el futuro.
+
+• Fecha de referencia: elige un día del que sepas con certeza qué turno te tocó y la app calcula todo el resto.
+
+• Excepciones por día: cambia un turno concreto, marca festivos o añade notas sin alterar el patrón base.
+
+• Varios calendarios: guarda y gestiona diferentes agendas (personal, familiar, trabajo).
+
+• Horarios editables: define hora de inicio y fin para cada tipo de turno.
+
+• Colores personalizables: asigna un color a cada turno o usa colores uniformes.
+
+• Exportación e importación: crea copias de seguridad en JSON y transfiérelas a otro dispositivo.
+
+• Idiomas: disponible en español e inglés con detección automática del idioma del dispositivo.
+
+• Tema claro y oscuro: se adapta automáticamente al sistema o permite elección manual.
+
+• Diseño mobile-first: optimizado para pantallas de teléfono en orientación vertical.
+
+MANTENIMIENTO:
+
+• Tus datos se guardan únicamente en tu dispositivo (IndexedDB).
+• No necesitas cuenta, conexión a internet ni registro.
+• No se envía ninguna información a servidores externos.
+• Puedes exportar una copia JSON y eliminar la app sin perder datos mientras conserves la copia.
+
+Motiva Shift está diseñada para cualquier sector con turnos rotatorios: seguridad, sanidad, emergencias, transporte, industria, hostelería y servicios 24 horas.
+
+Desarrollada por Motiva Studio (motiva.studio).

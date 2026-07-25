@@ -1,0 +1,1 @@
+Configurable calendar for rotating shifts and work cycles. Calculate your daily shift offline without accounts.
