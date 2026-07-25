@@ -23,10 +23,23 @@ npm-debug.log*
 .tmp/
 tmp/
 
-# Android (future Capacitor phase)
+# Android / Capacitor
 app/android/.gradle/
 app/android/local.properties
 app/android/app/build/
 app/android/build/
+app/android/keystore.properties
 *.jks
 *.keystore
+key.properties
+google-services.json
+
+# APKs and AABs (build artifacts)
+*.apk
+*.aab
+
+# Screenshots (test artifacts)
+screenshots/
+
+# Old privacy policy folder (moved to docs/)
+privacy-policy/

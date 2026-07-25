@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Motiva Shift</string>
+    <string name="title_activity_main">Motiva Shift</string>
+    <string name="package_name">studio.motiva.shift</string>
+    <string name="custom_url_scheme">studio.motiva.shift</string>
+</resources>

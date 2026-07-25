@@ -29,6 +29,20 @@ npm run dev
 npm run check
 ```
 
+## Android
+
+```bash
+cd app
+npm run android:sync    # Build web + sync Capacitor
+npm run android:open    # Abrir Android Studio
+npm run android:debug   # Build APK debug
+npm run android:bundle  # Build AAB release
+```
+
+## Publicación
+
+Ver `docs/RELEASE_ANDROID.md` y `docs/PLAY_CONSOLE_CHECKLIST.md`.
+
 ## Versión
 
-0.3.0
+0.4.0 (candidata Android)

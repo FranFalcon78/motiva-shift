@@ -1,0 +1,1 @@
+Calendario configurable para turnos rotatorios y ciclos de trabajo. Calcula tu turno diario sin conexión ni cuentas.
